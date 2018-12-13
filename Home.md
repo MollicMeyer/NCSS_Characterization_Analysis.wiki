@@ -1,0 +1,1 @@
+![](https://github.com/MollicMeyer/Media/blob/master/slopebigview.png)
